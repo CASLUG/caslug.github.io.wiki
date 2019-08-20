@@ -3,5 +3,3 @@
 ```
 lug [at] opencas.org
 ```
-
-没错，是的，我们是中科院开源协会 OpenCAS 旗下的子团队～
